@@ -1,0 +1,88 @@
+/* Streak Calendar Custom Styles */
+.streak-calendar-wrapper {
+    width: 100%;
+}
+
+.react-calendar {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-family: inherit;
+}
+
+.react-calendar__navigation {
+    margin-bottom: 1rem;
+}
+
+.react-calendar__navigation button {
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s;
+}
+
+.react-calendar__navigation button:hover:not(:disabled) {
+    border-color: #00f5ff;
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+}
+
+.react-calendar__month-view__weekdays {
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+    text-align: center;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.react-calendar__tile {
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s;
+    position: relative;
+}
+
+.react-calendar__tile:hover {
+    border-color: #00f5ff;
+    background: rgba(0, 245, 255, 0.1);
+    transform: scale(1.05);
+}
+
+.react-calendar__tile--now {
+    border-color: #00f5ff;
+    animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.react-calendar__tile.has-submission {
+    background-color: rgba(0, 245, 255, 0.2);
+    border-color: #00f5ff;
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.4);
+}
+
+.react-calendar__tile.has-submission::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background: #00f5ff;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00f5ff;
+}
+
+.react-calendar__tile--active {
+    background-color: rgba(168, 85, 247, 0.2);
+    border-color: #a855f7;
+}
